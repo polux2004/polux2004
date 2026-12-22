@@ -1,91 +1,67 @@
-<img src="./assets/coast-photo.png" alt="Mountain coastline and ocean under a blue sky" width="100%">
+# Profile
 
-<h1 align="center">Sebastian De La Cruz</h1>
-<p align="center"><strong>Software Engineering · AI · Cloud · Cybersecurity</strong></p>
+<table width="100%">
+  <tr>
+    <td width="52%" valign="top">
+      <strong>Sebastian De La Cruz</strong><br>
+      I’m a Systems Engineering student at the University of Lima. I build web and backend applications, explore applied AI, and use AWS and OCI to deploy software. DevOps and security are part of how I approach that work.
+    </td>
+    <td width="48%" valign="top">
+      <strong>Selected project</strong><br>
+      <a href="https://github.com/polux2004/dental-screening-app"><strong>Dental Screening</strong></a> is a prototype for exploring visual signs of caries in dental photos through a React interface and a FastAPI inference service.<br>
+      <code>React</code> · <code>FastAPI</code> · <code>OpenCV</code> · <code>PyTorch</code>
+    </td>
+  </tr>
+</table>
 
-I’m a Systems Engineering student at the University of Lima. I build web and backend applications, explore applied AI, and work with AWS and OCI to bring software into the cloud. DevOps and security are part of how I approach that work.
+## Languages
 
-## Technologies
-
-<p align="center"><strong>Frontend</strong></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,nextjs,tailwind&amp;theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Angular, Next.js, Tailwind CSS" title="HTML · CSS · JavaScript · TypeScript · React · Angular · Next.js · Tailwind CSS" height="48">
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-222222?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&amp;logo=rust&amp;logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square" alt="SQL">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/Bash%20%2F%20Shell-324A3B?style=flat-square&amp;logo=gnubash&amp;logoColor=white" alt="Bash / Shell">
 </p>
 
-<p align="center"><strong>Backend & languages</strong></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,flask,django,nodejs,java,php&amp;theme=dark" alt="Python, FastAPI, Flask, Django, Node.js, Java, PHP" title="Python · FastAPI · Flask · Django · Node.js · Java · PHP" height="48">
-</p>
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="50%" align="left">Libraries &amp; Frameworks</th>
+      <th width="50%" align="left">Tools &amp; Platforms</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top"><strong>Frontend</strong><br>React, Angular, Next.js, Tailwind CSS</td>
+      <td valign="top"><strong>Databases</strong><br>PostgreSQL, MySQL, MongoDB, SQL Server, Supabase</td>
+    </tr>
+    <tr>
+      <td valign="top"><strong>Backend</strong><br>FastAPI, Flask, Django, Node.js</td>
+      <td valign="top"><strong>Cloud &amp; DevOps</strong><br>AWS, OCI, Docker, GitHub Actions, Git, Linux, Nginx</td>
+    </tr>
+    <tr>
+      <td valign="top"><strong>AI &amp; Data</strong><br>Pandas, NumPy, scikit-learn, PyTorch, TensorFlow, OpenCV, YOLO, Hugging Face</td>
+      <td valign="top"><strong>Security</strong><br>Burp Suite, Nmap, SonarQube, ZAP, Trivy</td>
+    </tr>
+  </tbody>
+</table>
 
-<p align="center"><strong>Databases</strong></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase&amp;theme=dark" alt="PostgreSQL, MySQL, MongoDB, Supabase" title="PostgreSQL · MySQL · MongoDB · Supabase" height="48">
-  <img src="./assets/stack/sql-server.svg" alt="SQL Server" title="SQL Server" width="48" height="48">
-</p>
+## Most Used Languages
 
-<p align="center"><strong>AI & data</strong></p>
-<p align="center">
-  <img src="./assets/stack/pandas.svg" alt="Pandas" title="Pandas" width="48" height="48">
-  <img src="./assets/stack/numpy.svg" alt="NumPy" title="NumPy" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,opencv&amp;theme=dark" alt="scikit-learn, PyTorch, TensorFlow, OpenCV" title="scikit-learn · PyTorch · TensorFlow · OpenCV" height="48">
-  <img src="./assets/stack/yolo.svg" alt="YOLO" title="YOLO" width="48" height="48">
-  <img src="./assets/stack/hugging-face.svg" alt="Hugging Face" title="Hugging Face" width="48" height="48">
-  <img src="./assets/stack/openai.svg" alt="LLM and OpenAI APIs" title="LLM / OpenAI APIs" width="48" height="48">
-</p>
-
-<p align="center"><strong>Cloud & DevOps</strong></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,git,github,githubactions,docker,linux,nginx&amp;theme=dark" alt="AWS, Git, GitHub, GitHub Actions, Docker, Linux, Nginx" title="AWS · Git · GitHub · GitHub Actions · Docker · Linux · Nginx" height="48">
-  <img src="./assets/stack/oci.svg" alt="Oracle Cloud Infrastructure" title="Oracle Cloud Infrastructure" width="48" height="48">
-  <img src="./assets/stack/docker-compose.svg" alt="Docker Compose" title="Docker Compose" width="48" height="48">
-</p>
-
-<p align="center"><strong>AWS services</strong></p>
-<p align="center">
-  <img src="./assets/stack/ec2.svg" alt="AWS EC2" title="AWS EC2" width="48" height="48">
-  <img src="./assets/stack/s3.svg" alt="AWS S3" title="AWS S3" width="48" height="48">
-  <img src="./assets/stack/lambda.svg" alt="AWS Lambda" title="AWS Lambda" width="48" height="48">
-  <img src="./assets/stack/rds.svg" alt="AWS RDS" title="AWS RDS" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=dynamodb&amp;theme=dark" alt="AWS DynamoDB" title="AWS DynamoDB" height="48">
-  <img src="./assets/stack/api-gateway.svg" alt="Amazon API Gateway" title="Amazon API Gateway" width="48" height="48">
-  <img src="./assets/stack/iam.svg" alt="AWS IAM" title="AWS IAM" width="48" height="48">
-</p>
-
-<p align="center"><strong>Security</strong></p>
-<p align="center">
-  <img src="./assets/stack/burp-suite.svg" alt="Burp Suite" title="Burp Suite" width="48" height="48">
-  <img src="./assets/stack/nmap.svg" alt="Nmap" title="Nmap" width="48" height="48">
-  <img src="./assets/stack/sonarqube.svg" alt="SonarQube" title="SonarQube" width="48" height="48">
-  <img src="./assets/stack/zap.svg" alt="ZAP" title="ZAP" width="48" height="48">
-  <img src="./assets/stack/trivy.svg" alt="Trivy" title="Trivy" width="48" height="48">
-  <img src="./assets/stack/pentesting.svg" alt="Web and network penetration testing" title="Web and network penetration testing" width="48" height="48">
-</p>
-
-## Selected project
-
-**[Dental Screening](https://github.com/polux2004/dental-screening-app)** — A prototype for exploring visual signs of caries in dental photos through a React interface and a FastAPI inference service.<br>
-`React` · `FastAPI` · `OpenCV` · `PyTorch`
-
-## 3D contributions
-
-<!-- The workflow replaces this temporary SVG with the real contribution graph on its first run. -->
-<p align="center">
-  <img src="./profile-3d-contrib/profile-gitblock.svg" alt="3D visualization of Sebastian's GitHub contributions" width="100%">
-</p>
-
-## Certifications
-
-- AWS Certified AI Practitioner
-- Junior Penetration Tester (eJPT)
-- Oracle Cloud Infrastructure Foundations
-- Ethical Hacking Essentials — EC-Council
-
-## Contact
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sebastian-de-la-cruz-88aa0a273/"><img src="https://skillicons.dev/icons?i=linkedin&amp;theme=dark" alt="LinkedIn" title="LinkedIn" width="44" height="44"></a>
-  <a href="https://www.instagram.com/po1uuux/"><img src="https://skillicons.dev/icons?i=instagram&amp;theme=dark" alt="Instagram" title="Instagram" width="44" height="44"></a>
-  <a href="https://discord.com/users/508288572378578974"><img src="https://skillicons.dev/icons?i=discord&amp;theme=dark" alt="Discord" title="Discord" width="44" height="44"></a>
-  <a href="mailto:poluxdelacruz@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&amp;theme=dark" alt="Email" title="Email" width="44" height="44"></a>
-  <a href="https://github.com/polux2004"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub" title="GitHub" width="44" height="44"></a>
-</p>
+<table width="100%">
+  <tr>
+    <td width="36%" valign="top">
+      <strong>Web application</strong><br>TypeScript, JavaScript, HTML, CSS<br><br>
+      <strong>Data analysis</strong><br>Python, SQL<br><br>
+      <strong>Command-line tools</strong><br>Rust, Bash / Shell
+    </td>
+    <td width="64%" valign="top">
+      <strong>3D contributions</strong><br>
+      <img src="./profile-3d-contrib/profile-gitblock.svg" alt="3D visualization of Sebastian’s GitHub contributions" width="100%">
+    </td>
+  </tr>
+</table>
