@@ -1,6 +1,6 @@
 # 👨‍💻 Profile
 
-<img align="right" width="150" alt="Laptop illustration" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/3D/laptop_3d.png">
+<img align="right" width="150" alt="Sebastian coding on a retro computer, animated in pixel art" src="./assets/sebastian-coding.gif">
 
 ```ts
 const aboutMe = {
