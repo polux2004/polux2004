@@ -15,7 +15,7 @@ const aboutMe = {
 
 ## Selected Projects
 
-- **ERPNext Sales & Electronic Invoicing** — I customized sales workflows and automated invoice PDF generation, submission to Chile’s tax authority (SII), and status tracking. I deployed ERPNext on AWS with Docker, MariaDB, and Redis and added automated security checks with GitHub Actions.
+- **[ERPNext Sales & Electronic Invoicing](https://github.com/polux2004/erpnext-demo)** — I customized sales workflows and automated invoice PDF generation, submission to Chile’s tax authority (SII), and status tracking. I deployed ERPNext on AWS with Docker, MariaDB, and Redis and added automated security checks with GitHub Actions.
 - 🦷 **[Dental Screening](https://github.com/polux2004/dental-screening-app)** — As part of a co-authored thesis, I built a prototype that uses React, FastAPI, OpenCV, and PyTorch to explore visual signs of caries in dental photos.
 
 # ⌨️ Languages
